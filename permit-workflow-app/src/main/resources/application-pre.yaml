@@ -1,0 +1,12 @@
+spring:
+  config:
+    activate:
+      on-profile: qa
+  name: application-qa.yaml
+  environment: qa
+  enabled: false
+  datasource:
+    url: jdbc:postgresql://localhost:5432/permit-workflow
+    username: dedectadmin
+    password: dedect2025
+    driver-class-name: org.postgresql.Driver

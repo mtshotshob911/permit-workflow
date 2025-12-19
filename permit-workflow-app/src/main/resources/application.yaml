@@ -1,0 +1,32 @@
+spring:
+  profiles:
+    active: dev
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+      jdbc:
+        time_zone: UTC+2
+      connection:
+        pool_size: 50
+    database: postgresql
+    database-platform:
+  data:
+    jdbc:
+      repositories:
+        enabled: false
+management:
+  endpoints:
+    web:
+      exposure:
+        include: all
+    enabled-by-default: true
+server:
+  port: 8083
+  servlet:
+    context-path: /permit-workflow-rest
+    register-default-servlet: true
+logging:
+  level:
+    root: DEBUG

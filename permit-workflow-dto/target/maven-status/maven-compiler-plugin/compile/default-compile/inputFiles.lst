@@ -1,0 +1,12 @@
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/ActivityDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/NodeDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/NodeGroupDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/NodeTransitionDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/ProcessEventDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/ProcessInstanceDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/ProcessInstanceInboxTotalDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/ProcessRoleDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/ProcessUserDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/SearchFilterDto.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/SearchFilterType.java
+/home/mtshotshob/IdeaProjects/permit-workflow/permit-workflow-dto/src/main/java/za/gov/dedect/workflow/dto/StateDto.java

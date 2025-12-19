@@ -1,0 +1,16 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+    name: dev-YAML
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mydatabase
+    username: dedectadmin
+    password: dedect2025
+    driver-class-name: org.postgresql.Driver
+com.atomikos.icatch:
+  tm_unique_name: process-engine.tm
+  output_dir: ~/Downloads
+  log_base_dir: ~/temp
+  log_base_name: process-engine-lo
+
